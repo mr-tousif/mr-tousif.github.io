@@ -28,5 +28,4 @@ latest_posts:
 ---
 I enjoy exploring physics theories  and their phenomenological applications. My research interests span **particle astrophysics (Neutrinos, dark matter, neutron star, supernovae, and particle cosmology)** and **theoretical quantum science (quantum many-body dynamics, quantum information, and quantum computing)**.
 
-**
-Under Development**
+Web Pages Under Devlopment
